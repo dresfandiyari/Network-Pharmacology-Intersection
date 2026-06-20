@@ -8,7 +8,7 @@ A Python CLI pipeline for identifying synergistic hub genes and visualizing 3-wa
   <img src="https://img.shields.io/badge/python-3.9%2B-blue.svg" alt="Python Version">
   <img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License">
   <img src="https://img.shields.io/badge/Open%20Source-Yes-brightgreen.svg" alt="Open Source">
-  <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-blue.svg"alt="https://doi.org/10.5281/zenodo.20776693">
+  <a href="https://doi.org/10.5281/zenodo.20776693"><img src="https://zenodo.org/badge/1275399523.svg" alt="DOI"></a>
   <img src="https://img.shields.io/badge/code%20style-PEP8-orange.svg" alt="Code Style">
 </p>
 
