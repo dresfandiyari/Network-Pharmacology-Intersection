@@ -8,7 +8,7 @@ A Python CLI pipeline for identifying synergistic hub genes and visualizing 3-wa
   <img src="https://img.shields.io/badge/python-3.9%2B-blue.svg" alt="Python Version">
   <img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License">
   <img src="https://img.shields.io/badge/Open%20Source-Yes-brightgreen.svg" alt="Open Source">
-  <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-blue.svg" alt="DOI">
+  [![DOI](https://zenodo.org/badge/1275399523.svg)](https://doi.org/10.5281/zenodo.20776693)
   <img src="https://img.shields.io/badge/code%20style-PEP8-orange.svg" alt="Code Style">
 </p>
 
@@ -190,7 +190,7 @@ If this pipeline, in whole or in part, contributes to your research workflow, re
 
 ### APA Format
 
-> Esfandiyari, M. (2026). *Network Pharmacology Hub Gene Intersection Engine: An Object-Oriented Pipeline for Synergistic Target Discovery* (Version 1.0) [Computer software]. GitHub. https://github.com/yourusername/network-pharmacology-step3
+> Esfandiyari, M. (2026). *Network Pharmacology Hub Gene Intersection Engine: An Object-Oriented Pipeline for Synergistic Target Discovery* (Version 1.0) [Computer software]. GitHub. https://github.com/dresfandiyari/Network-Pharmacology-Intersection
 
 ### BibTeX
 
@@ -201,12 +201,9 @@ If this pipeline, in whole or in part, contributes to your research workflow, re
   year         = {2026},
   publisher    = {GitHub},
   version      = {1.0},
-  url          = {https://github.com/yourusername/network-pharmacology-step3},
+  url          = {https://github.com/dresfandiyari/Network-Pharmacology-Intersection},
   note         = {Step 3 of a multi-stage Network Pharmacology bioinformatics pipeline}
 }
-```
-
-> **Please replace the placeholder GitHub URL above with your actual repository address prior to publication.** A DOI may also be minted via [Zenodo](https://zenodo.org/) by linking your GitHub repository, which will generate a permanent, citable archival record for inclusion in manuscript Methods or Data Availability sections.
 
 ---
 
